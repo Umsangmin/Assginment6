@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Assginment6.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Assginment6.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Assginment6Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Assginment6">
+      <UniqueIdentifier>{CAB68AE6-51CC-3B27-A6C2-C714C523F667}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Assginment6\Assginment6.Build.cs">
+      <Filter>Source\Assginment6</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Assginment6\Assginment6.cpp">
+      <Filter>Source\Assginment6</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Assginment6\Assginment6.h">
+      <Filter>Source\Assginment6</Filter>
+    </ClInclude>
+    <Filter Include="Source\Assginment6\Private">
+      <UniqueIdentifier>{FA8D800D-6C92-3A9F-8F2A-529D0033DCC3}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Assginment6\Private\MovingActor.cpp">
+      <Filter>Source\Assginment6\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Assginment6\Private\MyGameModeBase.cpp">
+      <Filter>Source\Assginment6\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Assginment6\Private\MyPawn.cpp">
+      <Filter>Source\Assginment6\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Assginment6\Private\MyPlayerController.cpp">
+      <Filter>Source\Assginment6\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Assginment6\Private\Platform.cpp">
+      <Filter>Source\Assginment6\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Assginment6\Public">
+      <UniqueIdentifier>{03F96341-7C25-3F08-A3AC-18A0E49A7601}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\Assginment6\Public\MovingActor.h">
+      <Filter>Source\Assginment6\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Assginment6\Public\MyGameModeBase.h">
+      <Filter>Source\Assginment6\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Assginment6\Public\MyPawn.h">
+      <Filter>Source\Assginment6\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Assginment6\Public\MyPlayerController.h">
+      <Filter>Source\Assginment6\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Assginment6\Public\Platform.h">
+      <Filter>Source\Assginment6\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

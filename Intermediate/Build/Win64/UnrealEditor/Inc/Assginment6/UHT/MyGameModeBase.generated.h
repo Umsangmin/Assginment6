@@ -1,0 +1,60 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "MyGameModeBase.h"
+
+#ifdef ASSGINMENT6_MyGameModeBase_generated_h
+#error "MyGameModeBase.generated.h already included, missing '#pragma once' in MyGameModeBase.h"
+#endif
+#define ASSGINMENT6_MyGameModeBase_generated_h
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+// ********** Begin Class AMyGameModeBase **********************************************************
+ASSGINMENT6_API UClass* Z_Construct_UClass_AMyGameModeBase_NoRegister();
+
+#define FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h_10_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesAMyGameModeBase(); \
+	friend struct Z_Construct_UClass_AMyGameModeBase_Statics; \
+	static UClass* GetPrivateStaticClass(); \
+	friend ASSGINMENT6_API UClass* Z_Construct_UClass_AMyGameModeBase_NoRegister(); \
+public: \
+	DECLARE_CLASS2(AMyGameModeBase, AGameModeBase, COMPILED_IN_FLAGS(0 | CLASS_Transient | CLASS_Config), CASTCLASS_None, TEXT("/Script/Assginment6"), Z_Construct_UClass_AMyGameModeBase_NoRegister) \
+	DECLARE_SERIALIZER(AMyGameModeBase)
+
+
+#define FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h_10_ENHANCED_CONSTRUCTORS \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	AMyGameModeBase(AMyGameModeBase&&) = delete; \
+	AMyGameModeBase(const AMyGameModeBase&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, AMyGameModeBase); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(AMyGameModeBase); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(AMyGameModeBase) \
+	NO_API virtual ~AMyGameModeBase();
+
+
+#define FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h_7_PROLOG
+#define FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h_10_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h_10_INCLASS_NO_PURE_DECLS \
+	FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h_10_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class AMyGameModeBase;
+
+// ********** End Class AMyGameModeBase ************************************************************
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Assginment6_Source_Assginment6_Public_MyGameModeBase_h
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

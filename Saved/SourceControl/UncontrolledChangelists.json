@@ -1,0 +1,25 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Maps/Assignment6.umap",
+				"C:/UNREAL_ENGIN_FILE/UE_5.6/Engine/Content/EngineDebugMaterials/T_1x1_Grid_Mat.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Blueprint/BP_Platform.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Blueprint/BP_MovingActor.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Blueprint/BP_MyGameModeBase.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Inputs/IA_Move.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Inputs/IA_Look.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Inputs/IA_Jump.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Blueprint/BP_MyPlayerController.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Inputs/IMC_Character.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Character/BP_MyPawn.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Blueprint/ABP_Character.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Blueprint/BP_MyPawn.uasset",
+				"C:/UNREAL_ENGIN_FILE/Assginment6/Content/Resources/Characters/Animations/Manny/BS_MM_WalkRun.uasset"
+			]
+		}
+	]
+}
